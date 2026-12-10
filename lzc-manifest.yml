@@ -107,8 +107,8 @@ services:
       retries: 5
       start_period: 60s
   web:
-    # upstream: ghcr.io/shaongitbd/doory-frontend:0.3.1
-    image: ghcr.nju.edu.cn/shaongitbd/doory-frontend:0.3.1
+    # upstream: ghcr.io/shaongitbd/doory-frontend:0.4.0
+    image: ghcr.nju.edu.cn/shaongitbd/doory-frontend:0.4.0
     depends_on:
       - api
       - realtime
